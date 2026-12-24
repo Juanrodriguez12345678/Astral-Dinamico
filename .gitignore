@@ -1,0 +1,19 @@
+node_modules/
+dist/
+dist-prueba/
+test-results/
+playwright-report/
+*.tsbuildinfo
+.DS_Store
+capturas/
+
+# Secretos: solo se sube la plantilla vacía
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+.claude/settings.local.json
+CLAUDE.local.md
+*.log
